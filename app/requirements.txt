@@ -1,0 +1,6 @@
+flask==1.1.4
+markupsafe==2.0.1
+werkzeug==1.0.1
+redis==4.6.0
+prometheus-flask-instrumentator==4.1.1
+gunicorn==21.2.0
